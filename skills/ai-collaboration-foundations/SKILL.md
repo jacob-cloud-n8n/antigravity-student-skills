@@ -1,6 +1,6 @@
 ---
 name: ai-collaboration-foundations
-description: 為非技術學員建立可攜的 AI 協作檔案，並帶著學員用同一套工作循環完成真實任務。當使用者說「建立 AI 協作檔案」「帶我開始和 Agent 合作」「匯入以前的 GPT／Gem 工作方式」「幫我規劃工作」「我接下來要做什麼」或「把協作方式搬到 Codex」時使用。聚焦工作與學習方式，不採集詳細私人身分；可銜接 project-init、startup、shutdown、student-second-brain 與 gpt-role-to-codex-skill，但不取代它們。
+description: 為非技術學員建立可攜的 AI 協作檔案，並帶著學員用同一套工作循環完成真實任務。當使用者說「建立 AI 協作檔案」「帶我開始和 Agent 合作」「匯入以前的 GPT／Gem 工作方式」「幫我規劃工作」「我接下來要做什麼」或「把協作方式搬到 Codex」時使用。聚焦工作與學習方式，不採集詳細私人身分；可銜接 project-init、startup、shutdown 與 student-second-brain，但不取代它們。
 ---
 
 # AI 協作基礎
@@ -111,7 +111,7 @@ AI協作系統/
 - `project-init`：建立專案的 AGENTS.md、handoff 與版本基礎；本 Skill 不取代它。
 - `startup`／`shutdown`：負責每次工作的接續與保存；本 Skill 提供可引用的協作檔案與工作卡。
 - `student-second-brain`：保存來源、知識、成果與日誌；本 Skill 只在工作完成後提出「值得保存什麼」。
-- `gpt-role-to-codex-skill`：把已成熟、可重複的顧問／教練角色轉成 Skill；本 Skill 先分類並取得學員確認，再交棒。
+- 把成熟角色轉成 Skill：不需另裝技能，條件與一句話請法見 `references/prior-ai-import.md`「何時把角色轉成 Skill」；本 Skill 先分類並取得學員確認。
 
 建議新學員順序：工作環境準備 → AI 協作檔案 → 一項真實工作 → 專案初始化 → 開工／收工 → 第二大腦 → 把穩定流程做成 Skill。
 

@@ -1,11 +1,11 @@
 ---
 name: file-agent-tools
-description: 檔案處理 Agent 工具包（Word/Excel/PPT/PDF 自動化），包含 Windows PowerShell 核心 uv 套件一鍵安裝與「痛點 ➔ 一句話 Prompt」對應表。
+description: 檔案處理 Agent 工具包（Word/Excel/PPT/PDF 自動化），包含 Windows PowerShell 核心 uv 套件一鍵安裝。
 ---
 
 # 🛠️ 檔案處理 Agent 工具包 (File Agent Tools)
 
-本技能整合三師爸 Sense Bar 《AI Agent 基本功 EP03》的精華。它能協助 AI Agent（如 Claude Code, Codex, Antigravity, OpenCode 等）快速且安全地安裝 Word/Excel/PPT/PDF 及其他自動化處理套件，並提供教師與辦公室常見痛點的「一句話 Prompt 對照表」，讓 AI 真正發揮「手腳」功能來批次處理本機檔案。
+本技能整合三師爸 Sense Bar 《AI Agent 基本功 EP03》的精華。它能協助 AI Agent（如 Claude Code, Codex, Antigravity, OpenCode 等）快速且安全地安裝 Word/Excel/PPT/PDF 及其他自動化處理套件，讓 AI 真正發揮「手腳」功能來批次處理本機檔案。
 
 ---
 
@@ -55,29 +55,7 @@ powershell.exe -NoProfile -ExecutionPolicy Bypass -File ".\install_windows.ps1"
 
 ---
 
-## 📋 痛點 ➔ 一句話 Prompt 對照表
+## 📋 裝好之後
 
-您可以將以下「一句話」複製貼給您的 AI Agent，它將會依據對應的 Python 套件自動生成程式碼並為您執行檔案處理：
-
-### 📄 Word 篇
-*   **套印獎狀／通知單／成績單** ➔ *「讀這份班級名單 Excel，套進這個獎狀 Word 模板，每人產一份並存成 PDF」* (使用 `python-docx` + `openpyxl`)
-*   **出考卷（學生卷／教師卷分開）** ➔ *「把這些題目做成 Word，產出『學生卷（無答案）』和『教師卷（含詳解）』兩份」* (使用 `python-docx`)
-*   **講義合併與轉 PDF** ➔ *「把這資料夾的 Word 講義依檔名順序合併成一份，再另存成 PDF」* (使用 `python-docx` 或彙整工具)
-
-### 📊 Excel 篇
-*   **成績計算與排名標紅** ➔ *「讀 grades.xlsx，算總分與排名，不及格標紅，各班平均放最後一列，存成新檔」* (使用 `openpyxl` + `matplotlib` / `pandas`)
-*   **段考成績分析** ➔ *「分析這份答題明細，畫出各題答對率長條圖和全班分數分布圖」* (使用 `openpyxl` + `matplotlib`)
-*   **總成績單拆成各班／各生** ➔ *「把這份全校成績表，依『班級』欄拆成一個班一個 Excel 檔」* (使用 `openpyxl`)
-
-### 📑 PowerPoint 篇
-*   **教材大綱轉簡報** ➔ *「把這份教材大綱，每個重點做成一頁投影片，套用這個範本」* (使用 `python-pptx`)
-*   **圖片整批轉單字卡簡報** ➔ *「把這資料夾的圖片，每張做成一頁投影片，下方加檔名當標題」* (使用 `python-pptx` + `pillow`)
-*   **統一字型與加校徽/浮水印** ➔ *「把這份 PPT 全部字型改成標楷體，每頁右下角加上這張校徽」* (使用 `python-pptx`)
-
-### 📕 PDF 篇
-*   **PDF 合併與抽取頁面** ➔ *「把這些 PDF 合併成一份，並把第 5～8 頁單獨抽出來另存」* (使用 `pypdf` + `PyMuPDF`)
-*   **PDF 加浮水印** ➔ *「幫這份 PDF 每頁加上淡灰色浮水印『302 班 期中複習』」* (使用 `pypdf` + `reportlab`)
-
-### 🧰 其他常用小工具
-*   **連結批次轉 QR Code** ➔ *「把這 5 個連結各生一張 QR Code，貼到學習單」* (使用 `qrcode` + `pillow`)
-*   **PDF/PPT 轉 Markdown** ➔ *「把這份 PDF/PPT 轉成 Markdown」* (使用 `markitdown`)
+直接用白話告訴 AI 你要對哪些檔案做什麼即可，不用記套件名稱。三個好習慣：原檔先備份、先拿一份試做、做完抽查幾份。
+（2026-12-10 移除原「痛點 ➔ 一句話 Prompt 對照表」：對照測試顯示直接請 AI 做得一樣好，對照表反而讓回覆塞滿套件名。原文見 git 歷史。）

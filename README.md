@@ -18,7 +18,6 @@ npx skills add jacob-cloud-n8n/antigravity-student-skills --skill <技能名> -g
 - `25-file-agent-tools`
 - `agent-team-dispatch`
 - `ai-collaboration-foundations`
-- `gpt-role-to-codex-skill`
 - `image-workflow`
 - `code-animation`
 - `project-init`

@@ -38,7 +38,7 @@ class SkillContractTest(unittest.TestCase):
         self.assertIn("六步匯入精靈", self.import_guide)
         self.assertIn("instruction-only", self.import_guide)
         self.assertIn("需另接", self.import_guide)
-        self.assertIn("gpt-role-to-codex-skill", self.import_guide)
+        self.assertIn("何時把角色轉成 Skill", self.import_guide)
         self.assertIn("逐項連接與實測", self.import_guide)
 
     def test_work_cycle_requires_confirmation_and_second_task(self) -> None:
