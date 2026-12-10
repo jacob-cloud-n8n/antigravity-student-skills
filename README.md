@@ -11,7 +11,6 @@ npx skills add jacob-cloud-n8n/antigravity-student-skills --skill <技能名> -g
 ## 技能清單
 
 - `11-deep-research-explainer`
-- `12-error-screenshot-helper`
 - `13-find-skills`
 - `15-infographic-builder`
 - `18-youtube-thumbnail-beautifier`
